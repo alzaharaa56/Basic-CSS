@@ -1,0 +1,82 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+/* Header */
+.header {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 30px; background:#333; color:#fff;
+  position:sticky; top:0; z-index:1000; box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+.header nav { display:flex; gap:20px; }
+.header nav a { color:#fff; text-decoration:none; transition:0.3s; }
+.header nav a:hover { color:#ff9800; }
+
+/* Hero */
+.hero {
+  background-image:url('hero.jpg'); background-size:cover; height:400px;
+  display:flex; justify-content:center; align-items:center; position:relative;
+}
+.hero .overlay {
+  background:rgba(0,0,0,0.5); color:#fff; text-align:center; padding:20px;
+}
+.hero h1 { font-size:2.5rem; text-transform:uppercase; }
+.hero p { line-height:1.6; }
+.hero button {
+  margin-top:15px; padding:10px 20px; border:none; border-radius:5px;
+  background:#ff9800; cursor:pointer; transition:0.3s;
+}
+.hero button:hover { transform:scale(1.1); }
+
+/* About */
+.about { display:flex; gap:20px; padding:40px; }
+.about .image img { width:100%; border-radius:10px; }
+
+/* Services */
+.services { display:flex; gap:20px; padding:40px; }
+.card {
+  flex:1; background:#fff; padding:20px; border:1px solid #ccc;
+  border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.card:hover { transform:scale(1.05); }
+
+/* Gallery */
+.gallery {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:20px;
+}
+.gallery img {
+  width:100%; border-radius:8px; transition:0.3s;
+}
+.gallery img:hover { transform:scale(1.05); opacity:0.8; filter:grayscale(50%); }
+
+/* Contact */
+.contact { padding:40px; text-align:center; }
+.contact form { display:flex; flex-direction:column; gap:10px; max-width:400px; margin:auto; }
+.contact input, .contact textarea {
+  padding:10px; border:1px solid #ccc; border-radius:5px;
+}
+.contact input:focus, .contact textarea:focus { border-color:#ff9800; }
+.contact button {
+  background:#333; color:#fff; padding:10px; border:none; border-radius:5px;
+  cursor:pointer; transition:0.3s;
+}
+.contact button:hover { background:#ff9800; }
+
+/* Footer */
+footer { background:#333; color:#fff; text-align:center; padding:20px; }
+footer a { color:#ff9800; text-decoration:none; }
+
+/* Floating Button */
+.chat-btn {
+  position:fixed; bottom:20px; right:20px; background:#ff9800; color:#fff;
+  padding:10px 15px; border-radius:50px; cursor:pointer; transition:0.3s;
+  box-shadow:0 4px 8px rgba(0,0,0,0.2); z-index:2000;
+}
+.chat-btn:hover { transform:scale(1.1); background:#e67e22; }
+
+/* Responsive */
+@media(max-width:768px) {
+  .about { flex-direction:column; }
+  .services { flex-direction:column; }
+  .gallery { grid-template-columns:1fr 1fr; }
+}

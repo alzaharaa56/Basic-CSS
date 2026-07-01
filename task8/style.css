@@ -1,0 +1,39 @@
+
+.btn {
+    background-color: lightblue;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.5s, transform 0.5s; 
+}
+
+.btn:hover {
+    background-color: darkblue;
+    color: white;
+    transform: scale(1.2); 
+}
+
+
+.animated-box {
+    width: 150px;
+    height: 150px;
+    background-color: coral;
+    margin-top: 50px;
+    text-align: center;
+    line-height: 150px;
+    color: white;
+    animation: moveBox 3s infinite alternate; 
+}
+
+
+@keyframes moveBox {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(200px);
+        opacity: 0.5;
+    }
+}

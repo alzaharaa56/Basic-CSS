@@ -1,0 +1,12 @@
+.gallery img {
+    width: 200px;      
+    height: 150px;   
+    object-fit: cover; 
+    margin: 10px;
+    border: 2px solid #333;
+}
+
+
+.gallery img.contain {
+    object-fit: contain; 
+}

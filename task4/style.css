@@ -1,0 +1,26 @@
+.box1 {
+    display: block;
+    width: 300px;
+    height: 150px;
+    background-color: lightblue;
+    position: relative;
+    overflow: auto; 
+    z-index: 1;
+    cursor: pointer;
+}
+
+.box2 {
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+    position: absolute;
+    top: 80px;
+    left: 150px;
+    z-index: 2; 
+    opacity: 0.9;
+}
+
+.hidden-box {
+    visibility: hidden; 
+}
