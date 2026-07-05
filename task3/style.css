@@ -1,10 +1,19 @@
+
+body {
+    margin: 0;
+}
+
+
 .hero {
-    height: 100vh; 
-    background-color: lightblue; 
-    background-image: url("hospital-banner.jpg"); 
-    background-size: cover; 
-    background-repeat: no-repeat; 
-    background-position: center; 
-    text-align: center; 
-    padding-top: 100px; 
+    height: 100vh;
+    background-color: rgb(84, 204, 48);
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: rgb(156, 10, 10);
+    text-align: center;
+    padding-top: 200px;
+    font-family: Arial, sans-serif;
 }
